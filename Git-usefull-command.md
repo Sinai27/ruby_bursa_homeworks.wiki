@@ -1,6 +1,6 @@
 > 
-    * * git branch -a #show all branches
-    git log --oneline #show log without context
+    * git branch -a #show all branches
+    * git log --oneline #show log without context
     * git reset --hard HEAD~1 #remove last commit
     * git reset --hard <sha1-commit-id> #remove commit by sha-id
     * git reset --hard HEAD~1 && git push origin HEAD --force #remove last pushed commit

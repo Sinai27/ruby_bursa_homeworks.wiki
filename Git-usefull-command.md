@@ -21,5 +21,4 @@
     * git stash pop # применить спрятанные изменения и сразу же удалить их из стека
     * git update-index --assume-unchanged <file> # чтобы перестать следить за файлом
     * git update-index --no-assume-unchanged <file> # чтобы вернуть всё взад
-> 
 

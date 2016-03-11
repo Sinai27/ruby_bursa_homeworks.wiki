@@ -1,5 +1,5 @@
 > 
-    * git branch -a #show all branches
+    * * git branch -a #show all branches
     git log --oneline #show log without context
     * git reset --hard HEAD~1 #remove last commit
     * git reset --hard <sha1-commit-id> #remove commit by sha-id
